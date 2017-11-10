@@ -1,6 +1,5 @@
 # DL_Lesson3: W2Vec, Embedding visualization in TensorFlow
-## Embedded Words
-
+Code [here](https://github.com/slcc2c/Deep_Learning_Mine/tree/master/ICE%203)
 ![Process](https://github.com/slcc2c/5590-Deep-Learning/blob/master/Week3/Tensorboard%20Graphs/General%20Graph.png?raw=true)
 # ICE 3 Tasks
 
