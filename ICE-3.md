@@ -16,4 +16,4 @@
 Learning Rate of 1.0
 ![](https://github.com/slcc2c/Deep_Learning_Mine/blob/master/ICE%203/Learning%20Rate%20at%201.png)
 Learning Rate of 1.5, way higher Loss
-https://github.com/slcc2c/Deep_Learning_Mine/blob/master/ICE%203/Learning%20Rate%20at%201.5.png
+![](https://github.com/slcc2c/Deep_Learning_Mine/blob/master/ICE%203/Learning%20Rate%20at%201.5.png)
