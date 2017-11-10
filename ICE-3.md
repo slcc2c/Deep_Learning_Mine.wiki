@@ -1,6 +1,6 @@
 # DL_Lesson3: W2Vec, Embedding visualization in TensorFlow
 ## Embedded Words
-![Embedded Words]
+
 ![Process](https://github.com/slcc2c/5590-Deep-Learning/blob/master/Week3/Tensorboard%20Graphs/General%20Graph.png?raw=true)
 # ICE 3 Tasks
 
@@ -11,7 +11,7 @@
 ![](https://github.com/slcc2c/5590-Deep-Learning/blob/master/Week3/Tensorboard%20Graphs/loss.png)
 
 2. Show the embedding result in Tensorboard
-(https://github.com/datarocksAmy/MontePythonWithDeepLearning/raw/master/ICE/ICP%2303/Tensorboard%20Graphs/Embedding%20Words.gif)
+![Embedded Words](https://github.com/datarocksAmy/MontePythonWithDeepLearning/raw/master/ICE/ICP%2303/Tensorboard%20Graphs/Embedding%20Words.gif)
 3. Change some parameters like Learning Rate then see the change in Loss
 Learning Rate of 1.0
 ![](https://github.com/slcc2c/Deep_Learning_Mine/blob/master/ICE%203/Learning%20Rate%20at%201.png)
