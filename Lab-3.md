@@ -1,3 +1,8 @@
+# Assignment 3
+
+
+[code](https://github.com/slcc2c/Deep_Learning_Mine/tree/master/Lab3)
+
 # Report
 ## I.Introduction
 I enjoyed using Keras a lot, it made TensorFlow make a lot more sense finally. I chose to use the Reuters dataset from the Keras internal sets because I am interested in how machine learning can be used to analyze the news. 
@@ -17,9 +22,9 @@ VII.Evaluation & Discussion
 I used MSE to model loss and the internal TensorFlow methods to computer accuracy.
 VIII.Conclusion
 CNN
-![](Report/Screen%20Shot%202017-12-15%20at%2010.51.00%20PM.png)
+![](https://i.imgur.com/NDNBsf7.png)
 LTSM
-![](Report/Screen%20Shot%202017-12-15%20at%208.35.21%20PM.png)
+![](https://i.imgur.com/vWRcLmN.png)
 RNN
-![](Report/RNN2.png)
+![](https://i.imgur.com/uoPX5wq.png)
 I got the same results for each despite using the appropriate	model layers.
